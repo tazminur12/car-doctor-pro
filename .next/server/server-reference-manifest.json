@@ -1,0 +1,49 @@
+{
+  "node": {
+    "7fa2d9d3c2343b23f6a80f179f29e49320c77bc389": {
+      "workers": {
+        "app/checkout/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/checkout/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth/loginUser.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/actions/auth/saveOAuthUser.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        },
+        "app/services/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/services/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth/loginUser.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/actions/auth/saveOAuthUser.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/checkout/[id]/page": "rsc",
+        "app/services/[id]/page": "rsc"
+      }
+    },
+    "7f9392e8bb17f1964411b8c87bf57b0229edccd3be": {
+      "workers": {
+        "app/checkout/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/checkout/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth/loginUser.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/actions/auth/saveOAuthUser.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        },
+        "app/services/[id]/page": {
+          "moduleId": "[project]/.next-internal/server/app/services/[id]/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth/loginUser.js [app-rsc] (ecmascript)\", ACTIONS_MODULE1 => \"[project]/src/app/actions/auth/saveOAuthUser.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/checkout/[id]/page": "rsc",
+        "app/services/[id]/page": "rsc"
+      }
+    },
+    "7ffac741ea142225da1429731f21fd34e87004a732": {
+      "workers": {
+        "app/register/page": {
+          "moduleId": "[project]/.next-internal/server/app/register/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/actions/auth/registerUser.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/register/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "HzsPFED1YrkNH+CalIWC8R/qV/woJazKDZDmGYx2gnE="
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 66, "column": 0}, "map": {"version":3,"sources":["file:///Users/m2air/Documents/ProgrammerHero/Next.js/car-doctor-pro/src/app/api/my-bookings/route.js"],"sourcesContent":["import { NextResponse } from \"next/server\";\n\nexport async function GET(req) {\n    try {\n        console.log(\"Starting to fetch bookings...\");\n        \n        // Return empty array - no mock data\n        console.log(\"Returning empty bookings array\");\n        return NextResponse.json({\n            success: true,\n            message: \"No bookings found\",\n            bookings: []\n        });\n\n    } catch (error) {\n        console.error(\"Error in bookings API:\", error);\n        \n        // Return empty array even if there's an error\n        return NextResponse.json({\n            success: true,\n            message: \"No bookings available\",\n            bookings: []\n        });\n    }\n} "],"names":[],"mappings":";;;AAAA;;AAEO,eAAe,IAAI,GAAG;IACzB,IAAI;QACA,QAAQ,GAAG,CAAC;QAEZ,oCAAoC;QACpC,QAAQ,GAAG,CAAC;QACZ,OAAO,gIAAA,CAAA,eAAY,CAAC,IAAI,CAAC;YACrB,SAAS;YACT,SAAS;YACT,UAAU,EAAE;QAChB;IAEJ,EAAE,OAAO,OAAO;QACZ,QAAQ,KAAK,CAAC,0BAA0B;QAExC,8CAA8C;QAC9C,OAAO,gIAAA,CAAA,eAAY,CAAC,IAAI,CAAC;YACrB,SAAS;YACT,SAAS;YACT,UAAU,EAAE;QAChB;IACJ;AACJ","debugId":null}}]
+}
